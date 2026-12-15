@@ -3,29 +3,157 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>Проекты — Ulyashev Studio</title>
-  <style>
-    *{box-sizing:border-box}
-    body{margin:0;background:#f7f6f1;color:#192e28;font:16px/1.5 system-ui,sans-serif}
-    main{width:min(88%,980px);margin:0 auto;padding:clamp(24px,6vw,80px) 0}
-    header{font-weight:700;letter-spacing:-.03em;font-size:21px}
-    h1{font:400 clamp(54px,9vw,100px)/1 Georgia,serif;letter-spacing:-.05em;margin:12vh 0 42px}
-    a{display:flex;align-items:center;justify-content:space-between;gap:18px;border-block:1px solid #bec7c1;padding:26px 0;color:inherit;text-decoration:none}
-    a:hover,a:focus-visible{color:#955116}
-    strong{display:block;font:400 clamp(30px,5vw,46px) Georgia,serif;letter-spacing:-.03em}
-    small{display:block;margin-top:8px;font-size:16px}
-    span{font-size:30px}
-  </style>
+  <meta name="theme-color" content="#0b0b0d">
+  <title>Уляшевы — семейная веб-мастерская · Дизайн и разработка сайтов</title>
+  <meta name="description" content="Диана и Сергей Уляшевы. Вдвоём проектируем, разрабатываем и запускаем сайты для бизнеса. Посмотрите работы и обсудите свой проект напрямую с нами.">
+  <link rel="canonical" href="https://ulyashev-studio.github.io/">
+  <meta property="og:url" content="https://ulyashev-studio.github.io/">
+  <meta property="og:title" content="Уляшевы — семейная веб-мастерская">
+  <meta property="og:description" content="Делаем сайты вдвоём. От первой идеи до запуска вы работаете напрямую с нами.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ulyashev-studio.github.io/studio/double-u-3d.webp">
+  <link rel="icon" href="studio/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="studio/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="studio/source-serif-4-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="studio/home.css">
+  <script defer src="studio/home.js"></script>
+  <script defer src="studio/sign.js"></script>
 </head>
-<body>
+<body id="top">
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+  </svg>
+  <header class="wrap mast">
+    <a class="brand" href="#top"><img src="studio/mark.svg" alt="" width="44" height="38">Уляшевы</a>
+    <a class="outline pill" href="#contact">Обсудить проект <svg aria-hidden="true"><use href="#out"/></svg></a>
+    <button class="menu" aria-label="Открыть меню" aria-controls="navigation" aria-expanded="false" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg>
+    </button>
+    <nav id="navigation" aria-label="Основное меню">
+      <a href="#work">Работы</a>
+      <a href="#services">Услуги</a>
+      <a href="#about">О нас</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
   <main>
-    <header>Ulyashev Studio</header>
-    <h1>Проекты</h1>
-    <a href="/stroytak/">
-      <div><strong>СтройТак</strong><small>Каркасные дома и ремонт квартир · Сыктывкар</small></div>
-      <span aria-hidden="true">↗</span>
-    </a>
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="intro">
+        <p class="label"><span class="slashes" aria-hidden="true"></span>Семейная веб-мастерская</p>
+        <h1 id="headline">Делаем сайты<br><em>вдвоём.<svg aria-hidden="true" viewBox="0 0 366 32" preserveAspectRatio="none">
+          <path fill="#00d9f6" d="M3 21Q141 -3 359 14Q363 15 357 15Q158 6 6 25Q-4 26 3 21Z"/>
+          <path fill="#ff167f" d="M24 28C98 8 277 -1 362 5Q368 7 356 8C260 6 106 18 29 31Q19 32 24 28Z"/>
+        </svg></em></h1>
+        <p class="lead">Мы — Диана и Сергей Уляшевы. От первой идеи до&nbsp;запуска сайта вы работаете напрямую с&nbsp;нами.</p>
+        <a class="pill primary" href="#work">Смотреть работы <svg aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+      <div class="sign">
+        <div class="stage">
+          <img id="still" src="studio/double-u-3d.webp" alt="Знак Уляшевых из графита с голубой гранью и малиновой лентой" width="1349" height="1166" fetchpriority="high">
+          <canvas id="logo" data-model="studio/double-u.glb" tabindex="0" aria-label="Double-У. Поворот перетаскиванием или стрелками. Пробел — пауза, Home — исходный ракурс." hidden></canvas>
+          <span id="status" role="status" class="sr" hidden></span>
+        </div>
+        <div class="help" hidden>
+          <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M21 5.5C27 6.4 30 8.6 30 11c0 3.5-6 6-14 6S2 14.5 2 11c0-2.6 4-5 11-5.7M9 2l4 3.3-3.5 4"/></svg>
+          Потяните, чтобы повернуть
+          <button type="button" class="angles" title="Скопировать углы поворота" aria-label="Скопировать углы поворота">
+            <span></span>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M4 13H3V3h10v1"/></svg>
+          </button>
+          <span class="sr" role="status" id="angle-status"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="work" aria-labelledby="works-title">
+      <div class="section-top">
+        <h2 id="works-title">Избранные работы<sup>02</sup></h2>
+        <div class="switch" role="group" aria-label="Вид работ" hidden>
+          <button type="button" aria-pressed="true" aria-label="Сетка" title="Сетка" data-layout="grid">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M3 3h7.5v7.5H3zM13.5 3H21v7.5h-7.5zM3 13.5h7.5V21H3zM13.5 13.5H21V21h-7.5z"/></svg>
+          </button>
+          <button type="button" aria-pressed="false" aria-label="Список" title="Список" data-layout="list">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="projects">
+        <article>
+          <a class="project" href="https://ulyashev-studio.github.io/etnodom/" target="_blank" rel="noopener" aria-label="Открыть демо Этнодом в новой вкладке">
+            <div class="shot"><img src="studio/etnodom.webp" width="1440" height="940" alt="Главная «Этнодома» с видом с террасы на горы Дагестана" loading="lazy"></div>
+            <h3>Этнодом <small>Демо</small></h3>
+            <svg aria-hidden="true"><use href="#out"/></svg>
+          </a>
+          <p>Гостевой дом в&nbsp;дагестанском ауле Чох. В&nbsp;каменном доме 1875&nbsp;года семь номеров, кофейня и&nbsp;небольшой музей. С&nbsp;террасы открывается вид на&nbsp;горы и&nbsp;долину.</p>
+          <a class="similar" href="#contact" data-example="Этнодом">Обсудить похожий сайт <svg aria-hidden="true"><use href="#down"/></svg></a>
+        </article>
+        <article>
+          <a class="project" href="https://ulyashev-studio.github.io/stroytak/" target="_blank" rel="noopener" aria-label="Открыть демо СтройТак в новой вкладке">
+            <div class="shot"><img src="studio/stroytak.webp" width="1440" height="940" alt="Главная «СтройТак» с обращением Александра на стройке" loading="lazy"></div>
+            <h3>СтройТак <small>Демо</small></h3>
+            <svg aria-hidden="true"><use href="#out"/></svg>
+          </a>
+          <p>Бригада Александра Попова строит каркасные дома и&nbsp;ремонтирует квартиры в&nbsp;Сыктывкаре и&nbsp;Сыктывдинском районе. Заказчики могут приехать на&nbsp;объект на&nbsp;любом этапе работ.</p>
+          <a class="similar" href="#contact" data-example="СтройТак">Обсудить похожий сайт <svg aria-hidden="true"><use href="#down"/></svg></a>
+        </article>
+      </div>
+    </section>
+    <section id="services" class="wrap section split">
+      <h2>Что мы делаем</h2>
+      <div class="offers">
+        <details open>
+          <summary>Сайты под ключ <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Разберёмся, с чем к вам приходят клиенты. Подберём формат — от одной страницы до магазина. Подготовим структуру и дизайн, напишем код и запустим сайт на вашем домене.</p>
+        </details>
+        <details>
+          <summary>Доработка демо <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Уже видели наш вариант сайта для вашего бизнеса? Вместе пройдём путь от главной до заявки. Сверим факты, запишем правки и согласуем стоимость доработки и запуска.</p>
+        </details>
+        <details>
+          <summary>Интеграции и автоматизация <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Свяжем формы с почтой, мессенджером или CRM. Например, после расчёта на сайте менеджер получит выбранные параметры вместе с контактами клиента.</p>
+        </details>
+        <details>
+          <summary>Поддержка и продвижение <svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Обновим страницы, подключим аналитику, настроим рекламу в Яндекс Директе или ВКонтакте. Проверим, какие объявления приводят к обращениям.</p>
+        </details>
+      </div>
+    </section>
+    <section id="about" class="wrap section split">
+      <h2>Кто мы<em>?</em></h2>
+      <div class="team">
+        <p>В нашем знаке две буквы «У» — Уляшева и&nbsp;Уляшев. Малиновая лента — Диана, прямая голубая линия — Сергей.</p>
+        <div class="pair">
+          <div><h3>Диана</h3><p>Обсуждаю с вами задачу. Продумываю, что человек увидит первым и как дойдёт до выбора, записи или заказа. Отвечаю за дизайн.</p></div>
+          <div><h3>Сергей</h3><p>Пишу код и связываю сайт с вашими сервисами. Проверяю, что расчёты сходятся, а заявки доходят. Отвечаю за запуск.</p></div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="wrap section split">
+      <div>
+        <h2>Обсудим<br><em>проект?</em></h2>
+        <div class="direct">
+          <a href="mailto:sergey.ulyashev@gmail.com" id="email">sergey.ulyashev@gmail.com</a>
+          <a href="tel:+79180729368">+7 918 072-93-68</a>
+        </div>
+      </div>
+      <div class="letter" hidden>
+        <label for="message">Расскажите о своей задаче</label>
+        <textarea id="message" rows="4" maxlength="1000" placeholder="Чем вы занимаетесь? Что ваши клиенты чаще всего спрашивают по телефону?"></textarea>
+        <div class="send">
+          <a id="compose" href="mailto:sergey.ulyashev@gmail.com" class="pill primary">Открыть в почте <svg aria-hidden="true"><use href="#out"/></svg></a>
+          <button type="button" id="copy">Скопировать текст</button>
+        </div>
+        <p role="status" id="feedback"></p>
+      </div>
+    </section>
   </main>
+  <footer class="wrap">
+    <a class="brand" href="#top"><img src="studio/mark.svg" alt="" width="44" height="38">Уляшевы</a>
+    <span>© 2026 Семейная веб-мастерская</span>
+    <a href="#top">Наверх <svg aria-hidden="true"><use href="#down"/></svg></a>
+  </footer>
 </body>
 </html>
