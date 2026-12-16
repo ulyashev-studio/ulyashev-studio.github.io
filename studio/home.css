@@ -141,8 +141,6 @@ summary::-webkit-details-marker { display: none }
 summary svg { stroke-width: 1.5; transition: transform .2s }
 [open] > summary svg { transform: rotate(45deg) }
 details p { max-width: 41em; margin-bottom: 1.25em; padding-right: 1em }
-.pair h3 { color: #ff539f }
-.pair div+div h3 { color: var(--cyan) }
 
 /* Мастерская и контакты */
 .split { display: grid; grid-template-columns: 40% 1fr; gap: 5% }
@@ -150,7 +148,12 @@ details p { max-width: 41em; margin-bottom: 1.25em; padding-right: 1em }
 .offers details:first-child summary { padding-top: .2em }
 .offers svg { width: .9em; height: .9em }
 .team > p { font-size: clamp(25px,2.35vw,42px); color: var(--white); line-height: 1.28 }
+.logo-story { margin-top: 12px; font-size: 20px; font-weight: 100 }
+.logo-story strong { font-weight: 700 }
 .pair { margin-top: 3vw; display: grid; grid-template-columns: 1fr 1fr; gap: 3vw }
+.pair > :first-child h3 { color: #ff539f }
+.pair > :nth-child(2) h3 { color: var(--cyan) }
+.pair .together { grid-column: 1 / -1 }
 .pair p { margin-top: .8em }
 #contact h2 { font-size: clamp(60px,6.7vw,120px) }
 .direct { display: grid; justify-items: start; margin-top: 2.2em; font-size: clamp(18px,1.45vw,26px); gap: 6px }
