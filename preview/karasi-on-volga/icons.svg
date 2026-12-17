@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M5 3l3-.5 2.4 5.2-2.1 2.2q1.6 3.8 5.8 5.8l2.2-2.1 5.2 2.5L21 19q-.3 2.7-3.7 2.2C10 20 4 14 2.8 6.7Q2.4 3.3 5 3Z"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18m-13.5 4h.3m4.1 0h.3m4.1 0h.3m-9.1 3.5h.3m4.1 0h.3"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m12 1 3.35 7.1 7.65 1-5.6 5.45L18.9 22 12 18.3 5.1 22l1.5-7.45L1 9.1l7.65-1Z"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></symbol>
+<symbol id="house" viewBox="0 0 64 58">
+<path d="M2 50h60M9 49V26l17-16 17 16v23M4 26 26 5l22 21m-22-21 19 2 15 18-13 1m9 0v23M39 6V2h6v5M18 50V33h10v17M33 33h6v9h-6zM49 32h3v9h-3zM23 20h6v6h-6zM13 25l5-5m-6 9h26M12 34h3m-3 4h3m-3 4h3m-3 4h3m16 0h9M15 54h32"/>
+</symbol>
+<symbol id="bed" viewBox="0 0 64 58"><path d="M9 28V15q0-4 4-4h38q4 0 4 4v13M6 38l4-12h44l5 12M5 38h54v9H5zM8 47v5m48-5v5M14 26l1-6q1-3 4-3h8q3 0 3 3v6m4 0v-6q0-3 3-3h8q4 0 4 3l1 6M8 32h48m-48 3h48M22 6h20"/></symbol>
+<symbol id="lake" viewBox="0 0 64 58"><path d="M4 33h55M9 34l9 9h30l10-10M23 39l21-19m-4 2 3 3m-22 12-7 6 4 3 6-7M3 48q4-3 10 0t10 0 10 0 10 0 10 0 9 0M18 54q5-3 10 0t10 0 10 0M4 27h19m24 0h14M14 27a8 8 0 0 1 16-5M22 10v4m-11 1 3 3m-9 4 4 1m24-8-3 3M41 11q5-1 7 4 1-6 8-7"/></symbol>
+<symbol id="trees" viewBox="0 0 64 58"><path d="M4 50h56M19 54h27M23 50V27m-6 23v-6m15 6v-6M23 3 12 20l5-1-9 13 7-2L4 44l19-4 18 4-10-14 7 2-9-13 5 1L23 3Zm0 13v6m-5 2 5-4 5 4m-11 8 6-4 6 4m13 11 8-2 10 2-7-10 5 1-7-9 4 1-8-13-8 13 4-1-5 7m9-1v18M37 9a7 7 0 1 1 10-1"/></symbol>
+</svg>
