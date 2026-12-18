@@ -57,7 +57,7 @@ for (const link of document.querySelectorAll('.similar')) {
     updateLetter();
   };
 }
-document.querySelector('#copy').onclick = async () => {
+async function copyMessage(forMax = false) {
   if (!message.value.trim()) {
     message.focus();
     feedback.textContent = 'Сначала напишите пару слов о проекте.';
@@ -65,11 +65,15 @@ document.querySelector('#copy').onclick = async () => {
   }
   try {
     await navigator.clipboard.writeText(message.value);
-    feedback.textContent = 'Текст скопирован. Его можно вставить в переписку.';
+    feedback.textContent = forMax ? 'Текст скопирован. Вставьте его в чат MAX.' : 'Текст скопирован. Его можно вставить в переписку.';
   } catch {
     message.select();
     feedback.textContent = 'Выделили текст. Скопируйте его через меню устройства.';
   }
+}
+document.querySelector('#copy').onclick = () => copyMessage();
+document.querySelector('#compose-max').onclick = () => {
+  if (message.value.trim()) copyMessage(true);
 };
 
 const exampleId = new URLSearchParams(location.search).get('example');
