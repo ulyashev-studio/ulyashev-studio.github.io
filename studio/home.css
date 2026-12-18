@@ -257,3 +257,9 @@ footer svg { transform: rotate(180deg) }
   :root { scroll-behavior: auto }
   *,*::before,*::after { transition: none !important }
 }
+
+.work-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.5em; margin-top: auto }
+.work-links .similar { margin-top: 0 }
+.story { color: var(--cyan); padding-block: 10px; font-weight: 540 }
+.story:hover { color: var(--white) }
+.list .work-links, .projects article:last-child:nth-child(odd) .work-links { margin-top: 0 }

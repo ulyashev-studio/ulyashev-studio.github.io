@@ -1,0 +1,30 @@
+main.wrap { max-width: 1180px }
+.mast > a:last-child:hover, .next:hover strong { color: var(--cyan) }
+.heading { padding-top: clamp(44px,6vw,90px); max-width: 1020px }
+.heading .label { font-size: clamp(13px,1.15vw,17px) }
+.heading h1 { font-size: clamp(36px,5.45vw,84px); white-space: normal; text-wrap: balance; margin-block: .35em }
+.heading p:last-of-type { max-width: 36em; font-size: clamp(19px,1.8vw,27px); color: #ceced4; text-wrap: pretty }
+.heading .outline, .conclusion .primary { margin-top: 26px }
+figure { margin: clamp(28px,3.8vw,56px) 0 0 }
+.shot a { min-width: 0; cursor: zoom-in }
+.shot img { display: block; border: 1px solid var(--rule) }
+.shot a:hover img { border-color: var(--cyan) }
+figcaption { margin-top: 14px; color: var(--gray); font-size: 15px }
+.copy { position: relative; max-width: 710px; margin: clamp(56px,8vw,112px) auto 0 }
+.copy span { position: absolute; right: calc(100% + 40px); color: var(--cyan); font: italic 450 40px/1 Source,Georgia,serif }
+.copy h2 { font-size: clamp(30px,3.35vw,50px); line-height: 1.12; text-wrap: balance }
+.copy p { margin-top: 1em; color: #dfdfe3; font-size: clamp(18px,1.55vw,22px); line-height: 1.6; text-wrap: pretty }
+.conclusion { border-left: 3px solid var(--pink); padding-left: clamp(18px,3vw,42px) }
+.conclusion p { color: var(--white); font-weight: 500 }
+.next { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 80px; padding-block: 36px; border-top: 1px solid var(--rule); color: var(--gray) }
+.next strong { font-weight: 500; font-size: clamp(24px,3vw,40px); color: var(--white) }
+@media (max-width: 1040px) {
+  .copy span { position: static; display: block; margin-bottom: 12px; font-size: 30px }
+}
+@media (max-width: 680px) {
+  .mast .brand { font-size: 21px }
+  .mast > a:last-child { font-size: 14px }
+  .shot { display: flex; flex-direction: column-reverse; gap: 14px; align-items: center }
+  .shot a:last-child { width: min(75%,280px) }
+  .conclusion .primary { padding-inline: 1em; white-space: normal }
+}

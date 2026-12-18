@@ -47,7 +47,7 @@ updateLetter();
 let suggestion;
 for (const link of document.querySelectorAll('.similar')) {
   link.onclick = () => {
-    const example = link.dataset.example;
+    const example = link.dataset.example.replaceAll('«', '„').replaceAll('»', '“');
     const draft = 'Здравствуйте! Мне понравился сайт «' + example + '». Хочу обсудить похожий проект. Мы занимаемся ';
     if (!message.value.trim() || message.value === suggestion) {
       message.value = suggestion = draft;
@@ -71,3 +71,10 @@ document.querySelector('#copy').onclick = async () => {
     feedback.textContent = 'Выделили текст. Скопируйте его через меню устройства.';
   }
 };
+
+const exampleId = new URLSearchParams(location.search).get('example');
+if (exampleId && location.hash === '#contact') {
+  const story = [...document.querySelectorAll('.story')].find(a =>
+    a.getAttribute('href') === 'portfolio/' + exampleId + '/index.html');
+  story?.parentElement.querySelector('.similar').click();
+}
